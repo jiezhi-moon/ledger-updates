@@ -1,14 +1,14 @@
 {
-  "version": "1.0.18",
+  "version": "1.0.19",
   "schema_version": 2,
   "url": "https://api.github.com/repos/jiezhi-moon/ledger-updates/contents/app.html?ref=main",
-  "sha256": "f70470a794053314ba92d19e7b64d1e52cfcf7c99cb47e6c675dc24c5d9a2f22",
+  "sha256": "cf95ba3f1d10ca5b4a750feeaab8d9a9cb6666febbdc250fbef04344f5c87179",
   "files": [
     {
       "path": "記帳開票工具.html",
-      "version": "1.0.34",
+      "version": "1.0.35",
       "url": "https://api.github.com/repos/jiezhi-moon/ledger-updates/contents/app.html?ref=main",
-      "sha256": "f70470a794053314ba92d19e7b64d1e52cfcf7c99cb47e6c675dc24c5d9a2f22",
+      "sha256": "cf95ba3f1d10ca5b4a750feeaab8d9a9cb6666febbdc250fbef04344f5c87179",
       "executable": false
     },
     {
